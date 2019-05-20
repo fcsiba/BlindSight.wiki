@@ -19,3 +19,4 @@ The application will communicate to the user about all the objects in his/her vi
 ### 3. Text to Speech:
 The application will speak out loud any text for the user detected by the camera.
 
+![Click here to find out more details about the features of Blind Sight.](https://kaydrive.com/assets/9770240c/Poster%20Low%20Quality.PNG)
